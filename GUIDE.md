@@ -17,7 +17,7 @@ Stranica skuplja što se pisalo na Hajdukovu forumu nakon utakmice. Ništa se ne
 - **Stupac na grafu.** Otvara postove iz tih 15 minuta.
 - **Zastavica na grafu.** Vodi na stupac u kojem se to dogodilo.
 - **Ime autora** uz post. Otvara sve njegove postove.
-- **Kopiraj tekst** uz Bisere. Kopira biser da ga zalijepiš u poruku.
+- **Kopiraj** uz Bisere. Kopira biser da ga zalijepiš u poruku.
 - **Slika za WhatsApp.** Napravi sliku s najboljim biserom. Na mobitelu gumb Podijeli šalje je izravno, a Spremi sliku sprema je u galeriju.
 - **Traži riječ ili korisnika.** Filtrira Top postove dok tipkaš.
 - **Najviše reakcija, lajkova, dislajkova, Najnoviji.** Mijenja redoslijed Top postova.
